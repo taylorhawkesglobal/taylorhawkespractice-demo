@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <path d="M16 3C22 3 27 6 28 10C29 13 29 16 27 20C25 25 18 28 16 29C14 28 7 25 5 20C3 16 3 13 4 10C5 6 10 3 16 3Z" fill="none" stroke="#6E1423" stroke-width="1.5"/>
+  <path d="M16 5C21 5 25 8 26 11C27 13 27 15 25 18C23 22 18 25 16 26C14 25 9 22 7 18C5 15 5 13 6 11C7 8 11 5 16 5Z" fill="none" stroke="#6E1423" stroke-width="0.75" stroke-dasharray="1 1"/>
+  <text x="10" y="19" font-family="Georgia, serif" font-size="10" font-weight="bold" fill="#6E1423">T</text>
+  <text x="15" y="21" font-family="Georgia, serif" font-size="10" font-weight="bold" fill="#6E1423">H</text>
+  <path d="M13 9 L14 11 L16 10 L18 11 L19 9 L17 8 L16 9 L15 8 Z" fill="#6E1423"/>
+</svg>
