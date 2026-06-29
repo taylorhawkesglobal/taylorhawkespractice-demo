@@ -1,0 +1,6 @@
+{
+  "name": "Taylor Hawkes Practice",
+  "description": "Traditional and trustworthy recruitment website for accountancy and legal professionals with deep heritage aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
